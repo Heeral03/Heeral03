@@ -1,7 +1,6 @@
 <div align="center">
 
 # HEERAL MANDOLIA
-### Backend Developer & HealthTech Explorer
 
 <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/latte.png" width="100%" height="2" alt="separator"/>
 
@@ -25,7 +24,7 @@
 
 ## Overview
 
-CS Engineering student at LNMIIT focused on backend architecture and product development, currently exploring **HealthTech**: building secure decentralized infrastructure and intelligent agentic workflows for real medical systems.
+CS Undergrad who loves building and exploring new tech.
 
 ---
 
@@ -43,10 +42,5 @@ Systems     -> BullMQ, k6, Terraform, Redis Pub/Sub, Server-Sent Events
  
 ## King's College London x Across Medical
  
-Product Developer, Internship — Across Medical is a MedTech venture affiliated with King's College London, building cross-border health record infrastructure. My work there shaped how I think about healthcare software: high-stakes, regulation-bound, and unforgiving of shortcuts.
- 
-- Designed a GDPR-compliant, state-driven consent management system modeling the full data-access lifecycle for cross-border patient records.
-- Migrated a live family dashboard to a 45+ table Azure PostgreSQL schema, moving it from prototype to production-shaped infrastructure.
-- Evaluated Hyperledger Fabric vs. permissionless blockchain architectures for cross-border health record sharing, weighing compliance, scalability, and governance trade-offs.
-This experience is why healthcare software is where I want to keep building: a wrong consent flow or a dropped record isn't a minor bug, it's a real-world consequence, and that constraint has shaped how I approach every system since.
+Worked as a Product Developer in Across medical, a KCL affiliated Medtech venture.
  
