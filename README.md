@@ -1,6 +1,6 @@
-# Heeral Mandolia
-
-I build reliable clinical AI systems that show their evidence.
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Heeral Mandolia. I build reliable clinical AI. Healthcare is the domain I enjoy building in. Research intern at King's College London."/>
+</p>
 
 Engineer. Final-year CS at LNMIIT Jaipur.
 
