@@ -58,9 +58,3 @@ flowchart LR
 | **Infra** | Docker · Azure · Nginx · Terraform · k6 |
 | **Also speaks** | C · C++ · SQL · Solidity · Hyperledger Fabric |
 
----
-
-<p align="center">
-  <b>Looking for Applied AI Engineer roles, mostly in AI healthtech.</b><br/>
-  Internships, and full-time from 2027.
-</p>
